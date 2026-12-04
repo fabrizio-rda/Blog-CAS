@@ -154,8 +154,8 @@ body.home-page-v2{background:#efbcac;background-image:var(--warm);background-att
 .home-page-v2 .home-section-heading>p{font-weight:550}
 /* Sunset tones sampled from the supplied palette, across the entire home canvas. */
 body.home-page-v2{
-    background-color:#887ea8;
-    background-image:linear-gradient(90deg,#887ea8 0%,#bd85a8 23%,#d47e97 49%,#f59092 74%,#f9ae91 100%);
+    background-color:#765f8c;
+    background-image:linear-gradient(90deg,#765f8c 0%,#bd85a8 23%,#d47e97 49%,#f59092 74%,#f9ae91 100%);
     background-attachment:fixed;
 }
 @media(min-width:761px){
@@ -169,11 +169,11 @@ body.home-page-v2{
     .home-page-v2 .sidebar-note,
     .home-page-v2 .sidebar-note strong,
     .home-page-v2 .sidebar-nav a,
-    .home-page-v2 .sidebar-nav summary{color:#49334f}
+    .home-page-v2 .sidebar-nav summary{color:#fff7ef;text-shadow:0 1px 2px #49334f40}
     .home-page-v2 .sidebar-header,
-    .home-page-v2 .sidebar-note{border-color:#49334f26}
-    .home-page-v2 .sub-menu{border-left-color:#49334f33}
-    .home-page-v2 .sidebar-nav a.is-current{background:#fdf6c0;color:#49334f}
+    .home-page-v2 .sidebar-note{border-color:#fff7ef33}
+    .home-page-v2 .sub-menu{border-left-color:#fff7ef40}
+    .home-page-v2 .sidebar-nav a.is-current{background:#fdf6c0;color:#49334f;text-shadow:none}
     .home-page-v2 .sidebar-nav a:hover,
-    .home-page-v2 .sidebar-nav summary:hover{background:#fdf6c050;color:#49334f}
+    .home-page-v2 .sidebar-nav summary:hover{background:#fdf6c050;color:#49334f;text-shadow:none}
 }
