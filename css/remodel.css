@@ -1,0 +1,52 @@
+/* A restrained journal palette: warm overviews and dark reading pages. */
+:root{--wine:#652c43;--warm:linear-gradient(90deg,#f2bb94,#f2c2b7 50%,#e7aac0);--blue-panel:linear-gradient(120deg,#12365a,#225c7b 68%,#367f95);--wine-banner:linear-gradient(112deg,#60283f,#963e49 56%,#b96845)}
+body.listing-layout{background:#efbcac;background-image:var(--warm);color:#572b3f}
+.listing-layout .home-section-heading .eyebrow,.listing-layout .home-section-heading>p{color:#713b4c;text-shadow:none}
+.listing-layout .home-section-heading h2{color:#602d43}
+.listing-layout .home-hero,.listing-layout .page-hero{background:var(--wine-banner);border-color:#bd7f76;color:#fff4ea;box-shadow:0 16px 32px #713d4826}
+.listing-layout .home-hero h1{color:#fff4ea;font-weight:500}.listing-layout .home-hero h1 em{color:inherit;text-decoration:none;background:none}
+.home-hero-intro,.home-text-link{color:#ffeadf}.home-hero-index{background:#3b1b2c26;border-color:#efbaa66b;color:#fff0e5}.home-hero-index small{color:#f6d7cb}.home-hero-index strong{color:#fff4ed;background:#fff0e519}.home-hero-index p:nth-of-type(n) strong{color:#fff4ed;background:#fff0e519}
+.home-hero-link{background:#fff0e6;color:#692f43}
+.listing-layout .home-directory-list>a{color:#f3f8fc;background:linear-gradient(125deg,#143a62,#2f7293);border-color:#74a5bb}
+.listing-layout .home-directory-list>a:nth-child(2){background:linear-gradient(125deg,#552d4c,#864c66);border-color:#ae788e}
+.listing-layout .home-directory-list>a:nth-child(3){background:linear-gradient(125deg,#214d50,#3d7c78);border-color:#75a7a3}
+.listing-layout .home-directory-list>a:nth-child(4){background:linear-gradient(125deg,#343b65,#636997);border-color:#8b92b8}
+.home-directory-list>a>span{background:#ffffff17;border-color:#ffffff45}
+.listing-layout .home-project-card{min-height:230px;padding:32px;gap:26px;color:#fff3ec;background:linear-gradient(120deg,#602c43,#974d60);border-color:#b27986}
+.listing-layout .home-project-card:last-child{background:linear-gradient(120deg,#173d61,#376d88);border-color:#78a3b5}
+.home-project-card h3{font-size:26px}.home-project-card p{font-size:14px}.home-project-card .project-logo{width:115px;height:115px}
+footer.page-footer{background:none;border-radius:0;box-shadow:none;color:#713c50;border-top:1px solid #894e5c40}
+.listing-layout .month-title,.listing-layout .month-block:nth-child(n) .month-title{background:var(--wine-banner);border-color:#bd827a;font-weight:500}
+.sidebar-ib-logo{filter:brightness(.74);border-color:#d0d9df}
+/* Reading pages use a retractable navigation drawer on desktop as well. */
+body.detail-layout{background:#101d2b;background-image:linear-gradient(115deg,#101d2b,#192f42 55%,#223e4a);color:#f2f7fa}
+.detail-layout .main-content{margin-left:0;max-width:1180px;margin-right:auto;margin-left:auto;padding:90px 32px 0}
+.detail-layout .blog-topbar{display:none}
+.detail-layout .menu-toggle{display:flex;position:fixed;top:22px;left:24px;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid #8db5c266;border-radius:12px;background:linear-gradient(130deg,#174366,#307b92);color:white;font-size:22px;z-index:200;cursor:pointer}
+.detail-layout .sidebar{inset:16px auto 16px 16px;width:280px;max-width:calc(100vw - 36px);background:linear-gradient(165deg,#123f67,#267b91 65%,#4f9e9f);transform:translateX(calc(-100% - 20px));transition:transform .22s;z-index:100}
+.detail-layout .sidebar.is-open{transform:translateX(0)}
+.detail-layout .sidebar-header{padding:72px 22px 20px}.detail-layout .sidebar-header h2{font-size:18px;color:#e4f4fa}
+.detail-layout .overlay{position:fixed;inset:0;z-index:90;background:#05111bd1}.detail-layout .overlay.is-visible{display:block}
+.detail-layout.menu-open{overflow:hidden}
+.detail-layout .page-hero{background:linear-gradient(110deg,#143951,#275c70);border-color:#457385;margin-bottom:28px}
+.detail-layout .detail-section,.detail-layout .showcase-body,.detail-layout .info-card,.detail-layout .prose>p{background:var(--blue-panel);border-color:#426c824d;color:#f4f9fc;box-shadow:0 12px 28px #00000021}
+.detail-layout .detail-section:nth-of-type(n){border-top:1px solid #52859a70}
+.detail-layout .detail-section h2,.detail-layout .detail-section h3{color:#e0f2fa}
+.detail-layout .detail-back{background:#214d67;border-color:#42728a}
+.detail-layout .detail-visual{background:linear-gradient(120deg,#173c55,#2d6275);border-color:#3d7186}
+.detail-layout footer.page-footer{color:#b6cbd4;border-color:#a4c3d229}
+.detail-layout.page-profile{background:linear-gradient(110deg,#211a2b,#302337 65%,#3b2a3a)}
+.detail-layout.page-profile .prose>p{background:linear-gradient(115deg,#3c2c46,#5d3c58);border-color:#8861814d}
+.detail-layout.page-profile .page-hero{background:linear-gradient(100deg,#201b2b70,#39233344),url('../Imagenes/Dunas.png') center/cover;min-height:210px;display:flex;flex-direction:column;justify-content:center}
+.detail-layout.page-profile .content-wrap>.profile-header{width:fit-content;max-width:100%;padding:22px 28px;gap:22px;background:linear-gradient(115deg,#432d49,#65405d);border-color:#926a8559}
+.detail-layout.page-profile .content-wrap>.profile-header .profile-photo{width:104px;height:104px;border-radius:50%;border-width:3px;object-fit:cover}
+.profile-meta .name{font-size:25px}.profile-meta .subtitle{font-size:12px}
+.detail-layout.page-cas{background:linear-gradient(115deg,#101f26,#1b3439 70%,#234743)}
+.detail-layout.page-cas .info-card{background:linear-gradient(115deg,#23494e,#35696a);border-color:#5b8b8d59}
+.detail-layout.page-cas .cas-pillars li:nth-child(n){background:#0c2b3470;border-color:#76999540;box-shadow:none}
+.pending-content:empty{min-height:160px}.new-experience-card .showcase-body{min-height:150px}
+@media(max-width:950px){.home-project-card h3{font-size:23px}.listing-layout .home-project-card{min-height:205px}}
+@media(max-width:760px){.detail-layout .main-content{padding:84px 18px 0}.detail-layout .menu-toggle{top:18px;left:18px}.detail-layout .sidebar{inset:12px auto 12px 12px}.listing-layout .home-project-card{padding:24px;gap:18px;min-height:190px}.home-project-card .project-logo{width:85px;height:85px}.detail-layout.page-profile .content-wrap>.profile-header{padding:20px;gap:16px}.detail-layout.page-profile .content-wrap>.profile-header .profile-photo{width:88px;height:88px}.profile-meta .name{font-size:22px}}
+@media(max-width:390px){.detail-layout .main-content{padding-inline:14px}.detail-layout.page-profile .content-wrap>.profile-header{width:100%;flex-direction:row;flex-wrap:wrap}.home-project-card .project-logo{width:70px;height:80px}.home-project-card h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.detail-layout .sidebar{transition:none}}
+body.listing-layout .page-hero{background:var(--wine-banner);border-color:#bd7f76}

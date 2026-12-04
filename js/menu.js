@@ -81,6 +81,8 @@ if (currentFile === 'proyectos.html') document.body.classList.add('page-projects
         ]}
     ];
 
+    months.push({"name": "Septiembre", "items": [["septiembre1.html", "Sensibilización y entrega de cartillas de Occopata"], ["septiembre2.html", "Carrera Solidaria por Occopata"]]},{"name": "Octubre", "items": [["octubre1.html", "Participación en el kiosco CAS"], ["octubre2.html", "Donación de bebidas para el kiosco CAS"], ["octubre3.html", "Concientización como brigadista CAS"], ["octubre4.html", "Pintura"], ["octubre5.html", "Fútbol con amigos"]]},{"name": "Noviembre", "items": [["noviembre1.html", "Reciclando Ando: donación de un televisor"], ["noviembre2.html", "Donación de arroz y pan"], ["noviembre3.html", "AP Physics C: Mechanics"], ["noviembre4.html", "Cambridge C1 Advanced"]]});
+
     const allItem = document.createElement('li');
     const allLink = document.createElement('a');
     allLink.href = 'experiencias.html?v=20260903-7';
@@ -208,17 +210,18 @@ document.querySelectorAll('.sidebar-nav a').forEach(link => {
 });
 
 const mobileMenu = window.matchMedia('(max-width: 760px)');
+const usesDrawer = () => mobileMenu.matches || document.body.classList.contains('detail-layout');
 function syncMenuAccess() {
     const open = sidebar?.classList.contains('is-open');
-    if (sidebar) sidebar.inert = mobileMenu.matches && !open;
-    document.querySelector('.main-content')?.toggleAttribute('inert', mobileMenu.matches && open);
+    if (sidebar) sidebar.inert = usesDrawer() && !open;
+    document.querySelector('.main-content')?.toggleAttribute('inert', usesDrawer() && open);
 }
 toggle?.addEventListener('click', syncMenuAccess);
 overlay?.addEventListener('click', () => { syncMenuAccess(); toggle?.focus(); });
 mobileMenu.addEventListener('change', () => { closeMenu(); syncMenuAccess(); });
 syncMenuAccess();
 document.addEventListener('keydown', event => {
-    if (!mobileMenu.matches || !sidebar?.classList.contains('is-open')) return;
+    if (!usesDrawer() || !sidebar?.classList.contains('is-open')) return;
     if (event.key === 'Escape') {
         closeMenu(); syncMenuAccess(); toggle?.focus();
     }
