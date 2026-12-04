@@ -52,3 +52,53 @@ body.detail-layout{background:#101d2b;background-image:linear-gradient(115deg,#1
 body.listing-layout .page-hero{background:var(--wine-banner);border-color:#bd7f76}
 /* Overview cards share the wine-to-terracotta accent; blue is for reading pages. */
 .listing-layout .showcase-body{background:var(--wine-banner)}
+/* Integrated reading layout. This deliberately supersedes the card treatment. */
+:root{--wine-banner:linear-gradient(165deg,#45314d 0%,#72415e 58%,#a86170 100%)}
+.listing-layout .sidebar,.listing-layout .blog-topbar{background:transparent;border:0;box-shadow:none;border-radius:0;backdrop-filter:none}
+.listing-layout .sidebar-header,.listing-layout .sidebar-note{border-color:#80435b30}
+.listing-layout .sidebar-header .brand,.listing-layout .sidebar-header h2,.listing-layout .sidebar-note,.listing-layout .sidebar-note strong,.listing-layout .sidebar-nav a,.listing-layout .sidebar-nav summary{color:#632f47}
+.listing-layout .sidebar-nav a.is-current{background:#fff4ed70;color:#59283f}
+.listing-layout .sidebar-nav a:hover,.listing-layout .sidebar-nav summary:hover{background:#ffffff30}
+.listing-layout .blog-topbar a{color:#632f47}
+.listing-layout .sub-menu{border-left-color:#915b7155}
+.listing-layout .home-section-heading .eyebrow,.listing-layout .home-section-heading h2,.listing-layout .home-section-heading>p{color:#fff;text-shadow:0 1px 3px #633f5860}
+.listing-layout .home-hero .hero-label{background:none;border:0;border-radius:0;padding:0;color:white}
+.home-directory-list>a>span{display:none}
+@media(min-width:1201px){.listing-layout .home-directory-list>a{padding:28px 32px;min-height:185px}}
+body.detail-layout,body.detail-layout.page-profile{background:#0c192b;background-image:linear-gradient(110deg,#0a1627,#11243a 75%,#142b40)}
+.detail-layout .main-content{max-width:none;padding:0;margin:0}
+body.detail-layout .page-hero,body.detail-layout.page-profile .page-hero,body.detail-layout.page-cas .page-hero,body.detail-layout.page-project .page-hero,body.detail-layout.nature-experience .page-hero{margin:0 0 42px;border:0;border-bottom:1px solid #9fbddc55;border-radius:0;box-shadow:none;background:linear-gradient(100deg,#09182b99,#132a3c55),url('../Imagenes/Dunas.png') center/cover;min-height:290px;padding:100px max(24px,calc((100vw - 1000px)/2)) 44px;display:flex;flex-direction:column;justify-content:center}
+.detail-layout .page-hero h1{font-weight:450;max-width:1000px}
+.detail-layout .content-wrap{max-width:1000px;margin:0 auto 32px;padding:0 24px}
+.detail-layout .detail-section,.detail-layout .info-card,.detail-layout .prose>p,.detail-layout .detail-visual,.detail-layout .profile-header,.detail-layout.page-profile .prose>p,.detail-layout.page-profile .content-wrap>.profile-header,.detail-layout.page-cas .info-card,.detail-layout.page-cas .cas-pillars li:nth-child(n){background:none;border:0;border-radius:0;box-shadow:none}
+.detail-layout .detail-section:nth-of-type(n){border:0;border-bottom:1px solid #9fbddc20;padding:0 0 28px;margin:0 0 30px}
+.detail-layout .detail-section h2{font-size:17px;font-weight:550;color:#d3e7fa}
+.detail-layout .detail-section h3{color:#bad2ee}
+.detail-layout .detail-section p,.detail-layout .detail-section li,.detail-layout .prose>p{color:#d6e2f0;font-size:15px;line-height:1.9}
+.detail-layout .detail-visual{padding:0;margin-bottom:35px;justify-content:flex-start}
+.detail-layout .detail-visual img{max-height:400px;border-radius:8px}
+.detail-layout.page-profile .content-wrap>.profile-header{padding:0;margin-bottom:36px;gap:22px;min-height:0;width:fit-content}
+.detail-layout.page-profile .prose>p{padding:0 0 24px 22px;margin:0 0 28px;border-left:2px solid #9564dc88}
+.detail-layout.page-profile .profile-meta .label{color:#bb9ae9;letter-spacing:.1em}
+.detail-layout.page-profile .profile-meta .name{color:#eee5ff}
+.detail-layout.page-profile .profile-photo{border-color:#b79ae5;box-shadow:0 0 15px #9668de25}
+body.detail-layout.page-cas{background:#102829;background-image:linear-gradient(110deg,#0e2025,#15342f)}
+.detail-layout.page-cas .info-card{padding:0 0 30px;margin-bottom:35px;border-bottom:1px solid #7ebaa238}
+.detail-layout.page-cas .info-card .profile-header{padding:0;margin-bottom:24px}
+.detail-layout.page-cas .info-card p,.detail-layout.page-cas .cas-pillars span{color:#d2e8e0}
+.detail-layout.page-cas .cas-pillars li:nth-child(n){padding:18px 0;border-bottom:1px solid #7ebaa225}
+.detail-layout.page-cas .cas-pillars strong{color:#b2dfd0}
+.detail-layout .pending-content:empty{min-height:0;border:0}
+.detail-layout footer.page-footer{max-width:1000px;margin:40px auto 0;padding:25px 24px;border-radius:0;background:none}
+@media(max-width:760px){.detail-layout .main-content{padding:0}.detail-layout .content-wrap{padding-inline:22px}body.detail-layout .page-hero,body.detail-layout.page-profile .page-hero,body.detail-layout.page-cas .page-hero,body.detail-layout.page-project .page-hero,body.detail-layout.nature-experience .page-hero{padding:100px 24px 36px;min-height:250px;margin-bottom:32px}.detail-layout .detail-section p,.detail-layout .detail-section li,.detail-layout .prose>p{font-size:14px}.listing-layout .sidebar{background:linear-gradient(165deg,#45314d,#72415e 58%,#a86170);border-radius:20px}.listing-layout .sidebar.is-open .sidebar-header .brand,.listing-layout .sidebar.is-open .sidebar-header h2,.listing-layout .sidebar.is-open .sidebar-nav a,.listing-layout .sidebar.is-open .sidebar-nav summary,.listing-layout .sidebar.is-open .sidebar-note,.listing-layout .sidebar.is-open .sidebar-note strong{color:#fff0e8}.listing-layout .sidebar.is-open .sidebar-nav a.is-current{background:#fff1e3;color:#64344d}}
+@media(max-width:390px){.detail-layout .content-wrap{padding-inline:18px}.detail-layout.page-profile .content-wrap>.profile-header{padding:0;flex-wrap:wrap}.detail-layout.page-profile .prose>p{padding-left:16px}}
+/* Palette sampled from the supplied sidebar reference, shared by overviews. */
+:root{--overview:linear-gradient(165deg,#49334f 0%,#6d3f5c 52%,#a35e6e 100%);--wine-banner:var(--overview)}
+body.listing-layout{background:#49334f;background-image:var(--overview);background-attachment:fixed;color:#fff0ed}
+.listing-layout .sidebar-header .brand,.listing-layout .sidebar-header h2,.listing-layout .sidebar-note,.listing-layout .sidebar-note strong,.listing-layout .sidebar-nav a,.listing-layout .sidebar-nav summary,.listing-layout .blog-topbar a{color:#fff0ed}
+.listing-layout .sidebar-header,.listing-layout .sidebar-note{border-color:#ffffff20}
+.listing-layout .sub-menu{border-left-color:#ffffff30}
+.listing-layout .sidebar-nav a.is-current{background:#ffe8dc;color:#603e50}
+.listing-layout footer.page-footer{color:#f5dde5;border-color:#ffffff25}
+.listing-layout .home-hero,.listing-layout .page-hero{border-color:#bb8d9c66;box-shadow:0 16px 32px #271b342b}
+@media(max-width:760px){.listing-layout .sidebar{background:var(--overview)}}
