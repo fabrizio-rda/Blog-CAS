@@ -150,11 +150,7 @@ if (currentFile === 'proyectos.html') document.body.classList.add('page-projects
         'octubre1.html': ['Imagenes/kiosco-feria-ciencias.webp', 'Estudiantes atendiendo el kiosco CAS en la Feria de Ciencias']
     };
 
-    const pendingExperiences = new Set([
-        'junio3.html',
-        'julio2.html',
-        'agosto1.html', 'agosto2.html', 'agosto3.html'
-    ]);
+    const pendingExperiences = new Set();
 
     const projectImages = {
         'una_mascota.html': ['Imagenes/perros.png', 'Proyecto Una mascota, un amigo']
