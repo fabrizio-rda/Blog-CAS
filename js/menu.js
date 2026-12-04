@@ -151,8 +151,8 @@ if (currentFile === 'proyectos.html') document.body.classList.add('page-projects
     };
 
     const pendingExperiences = new Set([
-        'junio2.html', 'junio3.html',
-        'julio1.html', 'julio2.html',
+        'junio3.html',
+        'julio2.html',
         'agosto1.html', 'agosto2.html', 'agosto3.html'
     ]);
 
