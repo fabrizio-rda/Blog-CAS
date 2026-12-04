@@ -152,39 +152,19 @@ body.home-page-v2{background:#efbcac;background-image:var(--warm);background-att
     .home-page-v2 .home-section-heading h2{width:fit-content;max-width:100%}
 }
 .home-page-v2 .home-section-heading>p{font-weight:550}
-/* The rail and its transition share one continuous color layer: no edge or shadow. */
+/* One uninterrupted, page-wide gradient; the navigation simply sits on it. */
 @media(min-width:761px){
-    .home-page-v2{
-        --home-rail:calc(var(--sidebar) + 36px);
-        --home-transition:clamp(115px,14vw,220px);
-        --home-blend:linear-gradient(90deg,
-            #000 0,
-            #000 var(--home-rail),
-            rgba(0,0,0,.96) calc(var(--home-rail) + var(--home-transition) * .12),
-            rgba(0,0,0,.76) calc(var(--home-rail) + var(--home-transition) * .32),
-            rgba(0,0,0,.46) calc(var(--home-rail) + var(--home-transition) * .55),
-            rgba(0,0,0,.15) calc(var(--home-rail) + var(--home-transition) * .78),
-            transparent 100%);
+    body.home-page-v2{
+        background-color:#e7aac0;
+        background-image:linear-gradient(90deg,#49334f 0%,#e7aac0 38%,#f2bb94 100%);
+        background-attachment:fixed;
     }
     .home-page-v2 .sidebar{
         background:transparent;
-        border-right:0;
+        border:0;
         box-shadow:none;
     }
-    .home-page-v2::before{
-        content:"";
-        position:fixed;
-        inset:0 auto 0 0;
-        width:calc(var(--home-rail) + var(--home-transition));
-        background-image:var(--overview);
-        -webkit-mask-image:var(--home-blend);
-        mask-image:var(--home-blend);
-        pointer-events:none;
-        z-index:0;
-    }
     .home-page-v2 .main-content{
-        position:relative;
-        z-index:1;
-        padding-left:calc(var(--home-transition) * .78 + 12px);
+        padding-left:clamp(72px,8vw,112px);
     }
 }
