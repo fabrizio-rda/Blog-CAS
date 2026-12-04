@@ -81,7 +81,7 @@ if (currentFile === 'proyectos.html') document.body.classList.add('page-projects
         ]}
     ];
 
-    months.push({"name": "Septiembre", "items": [["septiembre1.html", "Sensibilización y entrega de cartillas de Occopata"], ["septiembre2.html", "Carrera Solidaria por Occopata"]]},{"name": "Octubre", "items": [["octubre1.html", "Participación en el kiosco CAS"], ["octubre2.html", "Donación de bebidas para el kiosco CAS"], ["octubre5.html", "Fútbol con amigos en Interlink"]]},{"name": "Noviembre", "items": [["noviembre1.html", "Reciclando Ando: donación de un televisor"], ["noviembre2.html", "Donación de arroz y pan"], ["noviembre3.html", "AP Physics C: Mechanics"], ["noviembre4.html", "Cambridge C1 Advanced"]]});
+    months.push({"name": "Septiembre", "items": [["septiembre1.html", "Sensibilización y entrega de cartillas de Occopata"], ["septiembre2.html", "Carrera Solidaria por Occopata"]]},{"name": "Octubre", "items": [["octubre1.html", "Participación en el kiosco CAS"], ["octubre2.html", "Donación de bebidas para el kiosco CAS"], ["octubre5.html", "Interleague"]]},{"name": "Noviembre", "items": [["noviembre1.html", "Reciclando Ando: donación de un televisor"], ["noviembre2.html", "Donación de arroz y pan"], ["noviembre3.html", "AP Physics C: Mechanics"], ["noviembre4.html", "Cambridge C1 Advanced"]]});
 
     const allItem = document.createElement('li');
     const allLink = document.createElement('a');
