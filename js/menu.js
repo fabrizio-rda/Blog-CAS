@@ -64,10 +64,10 @@ if (currentFile === 'proyectos.html') document.body.classList.add('page-projects
             ['mayo4.html', 'Donaciones al albergue Las patitas']
         ]},
         { name: 'Junio', items: [
-            ['junio1.html', 'Participación en el kiosco CAS'],
+            ['junio1.html', 'Kiosco CAS Ponle Corazón'],
             ['junio2.html', 'Concientización: Casual Day y partido'],
             ['junio3.html', 'Donación para la rifa Ponle Corazón'],
-            ['junio4.html', 'Salida a la USIL']
+            ['junio4.html', 'Visita a la USIL Pachacámac']
         ]},
         { name: 'Julio', items: [
             ['julio1.html', 'Partido de exhibición'],
@@ -81,7 +81,7 @@ if (currentFile === 'proyectos.html') document.body.classList.add('page-projects
         ]}
     ];
 
-    months.push({"name": "Septiembre", "items": [["septiembre1.html", "Sensibilización y entrega de cartillas de Occopata"], ["septiembre2.html", "Carrera Solidaria por Occopata"]]},{"name": "Octubre", "items": [["octubre1.html", "Participación en el kiosco CAS"], ["octubre2.html", "Donación de bebidas para el kiosco CAS"], ["octubre5.html", "Interleague"]]},{"name": "Noviembre", "items": [["noviembre1.html", "Reciclando Ando: donación de un televisor"], ["noviembre2.html", "Donación de arroz y pan"], ["noviembre3.html", "AP Physics C: Mechanics"], ["noviembre4.html", "Cambridge C1 Advanced"]]});
+    months.push({"name": "Septiembre", "items": [["septiembre1.html", "Sensibilización y entrega de cartillas de Occopata"], ["septiembre2.html", "Carrera Solidaria por Occopata"], ["septiembre3.html", "Donación de bebidas para el kiosco CAS"], ["septiembre4.html", "Cocina del kiosco CAS"]]},{"name": "Octubre", "items": [["octubre1.html", "Kiosco CAS Feria de Ciencias"], ["octubre2.html", "Donación de bebidas para el kiosco CAS"], ["octubre5.html", "Interleague"]]},{"name": "Noviembre", "items": [["noviembre1.html", "Reciclando Ando: donación de un televisor"], ["noviembre2.html", "Donación de arroz y pan"], ["noviembre3.html", "AP Physics C: Mechanics"], ["noviembre4.html", "Cambridge C1 Advanced"]]});
 
     const allItem = document.createElement('li');
     const allLink = document.createElement('a');
@@ -139,12 +139,20 @@ if (currentFile === 'proyectos.html') document.body.classList.add('page-projects
         'mayo1.html': ['Imagenes/Mayo1.png', 'Sensibilización de Una mascota, un amigo'],
         'mayo2.html': ['Imagenes/Mayo2.png', 'Ecolegio'],
         'mayo3.html': ['Imagenes/Mayo3.jpeg', 'Organización y transporte de leña'],
-        'mayo4.html': ['Imagenes/Mayo4.png', 'Donaciones al albergue']
+        'mayo4.html': ['Imagenes/Mayo4.png', 'Donaciones al albergue'],
+        'junio1.html': ['Imagenes/kiosco-cas-1.png', 'Kiosco CAS Ponle Corazón'],
+        'junio4.html': ['Imagenes/usil-pachacamac.webp', 'Edificio de la USIL en Pachacámac'],
+        'julio3.html': ['Imagenes/gift-cards-rifa.webp', 'Imagen referencial de tarjetas de regalo Starbucks'],
+        'septiembre1.html': ['Imagenes/occopata-comunidad.webp', 'Material del proyecto Occopata, Comunidad Hermana'],
+        'septiembre2.html': ['Imagenes/occopata-comunidad.webp', 'Material del proyecto Occopata, Comunidad Hermana'],
+        'septiembre3.html': ['Imagenes/kiosco-bebidas-juegos-florales.webp', 'Composición ilustrativa de dos cajas de Cielo y cuatro six packs de Frugos'],
+        'septiembre4.html': ['Imagenes/kiosco-cocina-juegos-florales.webp', 'Equipo de cocina del kiosco CAS durante los Juegos Florales'],
+        'octubre1.html': ['Imagenes/kiosco-feria-ciencias.webp', 'Estudiantes atendiendo el kiosco CAS en la Feria de Ciencias']
     };
 
     const pendingExperiences = new Set([
-        'junio1.html', 'junio2.html', 'junio3.html', 'junio4.html',
-        'julio1.html', 'julio2.html', 'julio3.html',
+        'junio2.html', 'junio3.html',
+        'julio1.html', 'julio2.html',
         'agosto1.html', 'agosto2.html', 'agosto3.html'
     ]);
 
