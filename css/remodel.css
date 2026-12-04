@@ -50,3 +50,5 @@ body.detail-layout{background:#101d2b;background-image:linear-gradient(115deg,#1
 @media(max-width:390px){.detail-layout .main-content{padding-inline:14px}.detail-layout.page-profile .content-wrap>.profile-header{width:100%;flex-direction:row;flex-wrap:wrap}.home-project-card .project-logo{width:70px;height:80px}.home-project-card h3{font-size:21px}}
 @media(prefers-reduced-motion:reduce){.detail-layout .sidebar{transition:none}}
 body.listing-layout .page-hero{background:var(--wine-banner);border-color:#bd7f76}
+/* Overview cards share the wine-to-terracotta accent; blue is for reading pages. */
+.listing-layout .showcase-body{background:var(--wine-banner)}
