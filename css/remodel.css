@@ -152,19 +152,28 @@ body.home-page-v2{background:#efbcac;background-image:var(--warm);background-att
     .home-page-v2 .home-section-heading h2{width:fit-content;max-width:100%}
 }
 .home-page-v2 .home-section-heading>p{font-weight:550}
-/* One uninterrupted, page-wide gradient; the navigation simply sits on it. */
+/* Sunset tones sampled from the supplied palette, across the entire home canvas. */
+body.home-page-v2{
+    background-color:#f9ae91;
+    background-image:linear-gradient(90deg,#f9ae91 0%,#f59092 26%,#d47e97 51%,#bd85a8 77%,#887ea8 100%);
+    background-attachment:fixed;
+}
 @media(min-width:761px){
-    body.home-page-v2{
-        background-color:#e7aac0;
-        background-image:linear-gradient(90deg,#49334f 0%,#e7aac0 38%,#f2bb94 100%);
-        background-attachment:fixed;
-    }
     .home-page-v2 .sidebar{
         background:transparent;
         border:0;
         box-shadow:none;
     }
-    .home-page-v2 .main-content{
-        padding-left:clamp(72px,8vw,112px);
-    }
+    .home-page-v2 .sidebar-header .brand,
+    .home-page-v2 .sidebar-header h2,
+    .home-page-v2 .sidebar-note,
+    .home-page-v2 .sidebar-note strong,
+    .home-page-v2 .sidebar-nav a,
+    .home-page-v2 .sidebar-nav summary{color:#49334f}
+    .home-page-v2 .sidebar-header,
+    .home-page-v2 .sidebar-note{border-color:#49334f26}
+    .home-page-v2 .sub-menu{border-left-color:#49334f33}
+    .home-page-v2 .sidebar-nav a.is-current{background:#fdf6c0;color:#49334f}
+    .home-page-v2 .sidebar-nav a:hover,
+    .home-page-v2 .sidebar-nav summary:hover{background:#fdf6c050;color:#49334f}
 }
