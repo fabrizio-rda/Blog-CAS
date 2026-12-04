@@ -102,3 +102,16 @@ body.listing-layout{background:#49334f;background-image:var(--overview);backgrou
 .listing-layout footer.page-footer{color:#f5dde5;border-color:#ffffff25}
 .listing-layout .home-hero,.listing-layout .page-hero{border-color:#bb8d9c66;box-shadow:0 16px 32px #271b342b}
 @media(max-width:760px){.listing-layout .sidebar{background:var(--overview)}}
+/* Distinct overview surfaces, with no colored outlines. */
+.listing-layout .home-hero{background:linear-gradient(118deg,#79577f,#a46f8c 60%,#bd8799);border:0;box-shadow:0 18px 40px #24152b30}
+.listing-layout .home-directory-list>a:nth-child(2){background:linear-gradient(120deg,#60527d,#88729f);border:0}
+.listing-layout .home-project-card:first-child{background:linear-gradient(120deg,#845477,#b17d91);border:0}
+.listing-layout .home-hero-index{background:#452d5130;border:0}
+.page-experiences-index .showcase-item,.listing-layout.page-projects-index .showcase-item{border:0;box-shadow:0 12px 28px #22162832;background:#433e58}
+.page-experiences-index .showcase-body,.listing-layout.page-projects-index .showcase-body{background:linear-gradient(135deg,#3d405b,#61546f);border:0;flex:1}
+.listing-layout .month-title,.listing-layout .month-block:nth-child(n) .month-title{background:none;border:0;border-radius:0;padding:12px 0;color:#fff0ed;border-bottom:1px solid #ffffff26}
+.page-experiences-index .showcase-media{margin:0;position:relative}
+.page-experiences-index .showcase-media figcaption{position:absolute;bottom:10px;left:12px;background:#172131c9;border-radius:5px;padding:4px 7px;color:#fff;font-size:10px}
+.page-experiences-index .new-experience-card .showcase-media img[src*="cas.png"],.page-experiences-index .new-experience-card .showcase-media img[src*="IB.jpg"]{object-fit:contain;padding:20px;background:#ddd5de}
+.listing-layout .page-hero{border:0}
+.listing-layout .month-title::after{display:none}
